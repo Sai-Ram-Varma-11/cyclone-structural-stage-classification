@@ -305,9 +305,9 @@ The training script reads the dataset from the `data/` folder and saves the mode
 - Study methods for improving performance on underrepresented intensity categories.
 - Add further visual analysis of cyclone development and regional patterns.
 
-## Author
+## Authors
 
-**Sai**
+**Sai and **
 **Praneeth**
 
 B.Tech – Computer Science and Engineering (AI & ML)
