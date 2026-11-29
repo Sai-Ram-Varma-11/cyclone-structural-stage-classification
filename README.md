@@ -129,7 +129,7 @@ Run `python train_model.py` again whenever you replace or update the dataset. Th
 - The map displays recorded observation points, not reconstructed tracks.
 - This is an academic demonstration, not an operational meteorological product. Use official IMD alerts and advisories for safety decisions.
 
-## 11. Viva-ready explanation
+## 11. Frequently Asked Questions
 
 **What does the system predict?**  
 It predicts the cyclone intensity grade (`D` through `SuCS`) for a supplied set of cyclone observation features.
