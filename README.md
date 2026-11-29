@@ -308,6 +308,7 @@ The training script reads the dataset from the `data/` folder and saves the mode
 ## Author
 
 **Sai**
+**Praneeth**
 
 B.Tech – Computer Science and Engineering (AI & ML)
 
